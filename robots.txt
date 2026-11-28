@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://annaheckel01.github.io/sitemap.xml
